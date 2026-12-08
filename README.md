@@ -2,7 +2,7 @@
 
 Personal portfolio project. An Excel Data Model with five linked dashboards on how semiconductor trade, sanctions, energy use and companies connect (2015-2025), plus the Python exploration behind it. Part of the dataset is synthetic.
 
-![Cover](Images/a-intro-cover.png)
+![Cover](a-intro-cover.png)
 
 ## Questions
 
@@ -28,28 +28,25 @@ Personal portfolio project. An Excel Data Model with five linked dashboards on h
 ### D1 Country power scorecard
 
 AI investment, trade, energy and revenue by country.
-![D1](Images/D1.png)
+![D1](D1.png)
 
 ### D2 Sanctions vs trade flows
 
 Who sanctions whom, and where chips flow.
-![D2](Images/D2.png)
-
+![D1](D2.png)
 ### D3 AI investment vs energy and grid
 
 Electricity, carbon and grid stress.
-![D3](Images/D3.png)
+![D1](D3.png)
 
 ### D4 Chip supply-chain dependency
 
 Concentration and geopolitical risk.
-![D4](Images/D4.png)
-
+![D1](D4.png)
 ### D5 Companies in country context
 
 Revenue, R\&D and sanction-flagged firms.
-![D5](Images/D5.png)
-
+![D1](D5.png)
 ## Key findings (2025)
 
 * The US and China hold 59% of AI investment.
